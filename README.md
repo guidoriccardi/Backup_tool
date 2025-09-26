@@ -1,7 +1,7 @@
 # Save this as create_readme.py and run with Python
 
 readme_content = """
-# `home-backup.sh` — Simple Home Directory Backup Script
+# `Backup tool` — Simple Home Directory Backup Script
 
 A lightweight and interactive Bash script to back up a home directory using `tar` and `pigz` for fast compression.
 
@@ -21,7 +21,7 @@ A lightweight and interactive Bash script to back up a home directory using `tar
 
 - Linux / Unix system
 - `bash`, `tar`, and `pigz` installed  
-  *(Install `pigz` with: `sudo apt install pigz`)*
+  *(Install `pigz` with: `install pigz with your package manager`)*
 
 ---
 
@@ -30,4 +30,4 @@ A lightweight and interactive Bash script to back up a home directory using `tar
 Run the script as a normal user:
 
 ```bash
-./home-backup.sh
+./backup.sh
